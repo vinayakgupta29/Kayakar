@@ -11,8 +11,11 @@ echo "Cleaned Fonts"
 # --output ./fonts/KayakarConlang-Regular.ttf
 fontforge -script tools/build_kayakar_font_v22.py  \
  --source font_forge_new_font.sfd   --output-ttf KayakarConlang.ttf
+echo "moving fonts"
 
 mv *.ttf ./fonts/
+
+echo "typst making ¬¬"
 
 typst compile ./tests/varanmala.typ --font-path fonts/
 typst compile ./tests/barahkhadi.typ --font-path fonts/
