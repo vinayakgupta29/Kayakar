@@ -5,7 +5,7 @@ rm -rf ./fonts/*
 echo "Cleaned Fonts"
 
 fontforge -script tools/build_kayakar_font_v23.py \
-    --source KayakarConlangv.sfd \
+    --source KayakarConlang.sfd \
     --output-ttf KayakarConlag.ttf
 
 echo "Fonts built in ./fonts/"
